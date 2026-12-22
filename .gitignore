@@ -1,0 +1,9 @@
+.env
+data/
+.npm/
+node_modules/
+.checks/
+.vercel/
+.env.*
+!.env.example
+*.zip

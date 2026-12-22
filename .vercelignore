@@ -1,0 +1,13 @@
+.env*
+.checks/
+.git/
+data/
+node_modules/
+*.zip
+*.sqlite*
+tests/
+server.js
+Dockerfile
+compose.yaml
+README.md
+DEPLOY-VERCEL.md
